@@ -1,0 +1,3 @@
+teste,estatistica,distribuicao,p_valor,gl,estimativa_floresta_menos_logistica,erro_padrao_auc
+McNemar corrigido,169.60358919687278,Qui-quadrado (1 gl),9.031234909274794e-39,1,0.017487706750111687,
+DeLong pareado,27.16830882391596,Normal padrão,1.5389342307129668e-162,,0.023433197397903036,8.625195462028558e-4

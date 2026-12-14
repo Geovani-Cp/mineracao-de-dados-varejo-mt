@@ -1,0 +1,18 @@
+# Dados individuais e artefatos locais
+base_final_v2.csv
+/arquivo/
+/renv/
+/.Rprofile
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+
+# Saídas da execução e retomada
+/resultados-modulares/
+/minha-execucao/
+.checkpoints/
+checkpoint_modelagem.rds
+/02_Analise_Varejo_MT.R
+.DS_Store
